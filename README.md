@@ -112,13 +112,13 @@ You need [NixOS](https://nixos.org/download/) with the `nix-command` and
 ### Run without installing
 
 ```shell
-nix run github:rti/noegress -- --allow-tcp example.org curl https://example.org
+nix run github:netpleb/noegress -- --allow-tcp example.org curl https://example.org
 ```
 
 Get usage help:
 
 ```shell
-nix run github:rti/noegress -- -h
+nix run github:netpleb/noegress -- -h
 ```
 
 ### Add to a flake-based NixOS system
@@ -128,7 +128,7 @@ package in `environment.systemPackages`:
 
 ```nix
 {
-  inputs.noegress.url = "github:rti/noegress";
+  inputs.noegress.url = "github:netpleb/noegress";
 
   outputs =
     { noegress, nixpkgs, ... }:

@@ -31,9 +31,9 @@ stdenvNoCC.mkDerivation {
 
   meta = with lib; {
     description = "Run commands with no network egress except what you allow";
-    homepage = "https://github.com/rti/noegress";
+    homepage = "https://github.com/netpleb/noegress";
     license = licenses.mit;
-    maintainers = with maintainers; [ rti ];
+    maintainers = with maintainers; [ netpleb ];
     mainProgram = "noegress";
     platforms = platforms.linux;
   };
